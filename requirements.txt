@@ -1,0 +1,4 @@
+flask
+apscheduler
+python-telegram-bot==20.4
+pytz
